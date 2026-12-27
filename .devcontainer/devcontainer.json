@@ -1,0 +1,6 @@
+{
+    "name": "receiptmandevpod",
+    "dockerComposeFile": "../docker-compose.yml",
+    "service": "receiptman",
+    "workspaceFolder": "/var/www"
+}
